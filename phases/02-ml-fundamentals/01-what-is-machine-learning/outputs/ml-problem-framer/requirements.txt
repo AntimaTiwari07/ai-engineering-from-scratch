@@ -1,0 +1,5 @@
+python-dotenv
+langchain
+langchain-mistralai
+mistralai
+langchain-core
